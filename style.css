@@ -1,0 +1,168 @@
+/* PAGE BASE */
+body {
+  margin: 0;
+  background: #0d0d0d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* BACKGROUND GRADIENTS */
+.bg1 {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top, rgba(120, 80, 255, 0.2), #0d0d0d);
+}
+
+.bg2,
+.bg3 {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  filter: blur(70px);
+  animation: float 6s ease-in-out infinite;
+}
+
+.bg2 {
+  top: 25%;
+  left: 25%;
+  background: rgba(100, 80, 255, 0.15);
+}
+
+.bg3 {
+  bottom: 25%;
+  right: 25%;
+  background: rgba(0, 200, 255, 0.15);
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-40px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* CONTENT WRAPPER */
+.content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* WELCOME TEXT */
+.welcome {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  opacity: 0.7;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* TITLE */
+.title {
+  margin: 20px 0;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 100px;
+  }
+}
+
+/* GRADIENT TEXT */
+.gradient-text {
+  background: linear-gradient(to right, #a855f7, #22d3ee, #facc15);
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: glow 4s infinite;
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 1px #a855f7);
+  }
+  50% {
+    filter: drop-shadow(0 0 8px #22d3ee);
+  }
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 20px;
+  opacity: 0.75;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.cta-button {
+  padding: 18px 40px;
+  font-size: 20px;
+  background: linear-gradient(to right, #a855f7, #22d3ee);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* DECORATIVE LINES + DOT */
+.decor {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.line {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #a855f7, transparent);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #a855f7;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
